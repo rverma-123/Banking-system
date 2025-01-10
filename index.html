@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Banking System</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Banking System</h1>
+        
+        <!-- Add User Form -->
+        <div class="form-container" id="add-user-form">
+            <h2>Create Account</h2>
+            <form id="user-form">
+                <label>Name: <input type="text" id="name" required></label>
+                <label>DOB: <input type="date" id="dob" required></label>
+                <label>City: <input type="text" id="city" required></label>
+                <label>Contact: <input type="text" id="contact" required></label>
+                <label>Email: <input type="email" id="email" required></label>
+                <label>Address: <input type="text" id="address" required></label>
+                <label>Password: <input type="password" id="password" required></label>
+                <label>Initial Balance: <input type="number" id="balance" required min="2000"></label>
+                <button type="submit">Create Account</button>
+            </form>
+        </div>
+
+        <!-- Login Form -->
+        <div class="form-container" id="login-form">
+            <h2>Login</h2>
+            <form id="login">
+                <label>Account Number: <input type="text" id="login-account" required></label>
+                <label>Password: <input type="password" id="login-password" required></label>
+                <button type="submit">Login</button>
+            </form>
+        </div>
+
+        <!-- User Dashboard (Post Login) -->
+        <div class="dashboard" id="dashboard" style="display:none;">
+            <h2>Welcome, <span id="user-name"></span></h2>
+            <p>Balance: <span id="user-balance"></span></p>
+            <button id="logout">Logout</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
